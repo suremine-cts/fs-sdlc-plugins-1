@@ -25,7 +25,7 @@ metadata:
     - jenkins
     - flowsource
   links:
-    - url: https://github.com/cts-suresh/fs-sdlc-plugins
+    - url: https://github.com/suremine-cts/fs-sdlc-plugins
       title: GitHub Repo
       icon: github
     - url: https://suremine.atlassian.net/browse/SCRUM
